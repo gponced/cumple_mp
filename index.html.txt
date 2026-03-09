@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Feliz cumpleaños, [[Maria Paula]]</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    :root {
+      --bg: #fff5f8;
+      --primary: #ff7aa2;
+      --secondary: #ffc8dd;
+      --text: #3a2b3a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #ffe4ef 0, #fff5f8 40%, #ffffff 100%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrapper {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 20px 16px 40px;
+    }
+    header {
+      text-align: center;
+      padding: 32px 16px 24px;
+    }
+    .tag {
+      display: inline-block;
+      background: #ffffffaa;
+      border-radius: 999px;
+      padding: 4px 14px;
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #b14b6a;
+      margin-bottom: 10px;
+    }
+    h1 {
+      font-size: 2.1rem;
+      color: #b0184e;
+      margin-bottom: 8px;
+    }
+    .sub {
+      font-size: 0.98rem;
+      max-width: 420px;
+      margin: 0 auto;
+      color: #5b455b;
+    }
+    .heart-line {
+      margin-top: 18px;
+      font-size: 1.4rem;
+      color: var(--primary);
+    }
+
+    .section-title {
+      margin: 32px 0 12px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #b0184e;
+      text-align: center;
+    }
+    .note {
+      text-align: center;
+      font-size: 0.9rem;
+      color: #6a546a;
+      margin-bottom: 16px;
+    }
+
+    .gallery {
+      display: grid;
+      gap: 16px;
+    }
+    @media (min-width: 720px) {
+      .gallery {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+    .card {
+      background: #ffffffdd;
+      border-radius: 16px;
+      padding: 10px 10px 14px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+      overflow: hidden;
+      border: 1px solid #ffd9e8;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      transform: translateY(0);
+      transition: transform 160ms ease, box-shadow 160ms ease;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 30px rgba(0,0,0,0.08);
+    }
+    .card img {
+      width: 100%;
+      border-radius: 14px;
+      display: block;
+      object-fit: cover;
+      max-height: 220px;
+    }
+    .chip {
+      display: inline-block;
+      font-size: 0.7rem;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--secondary);
+      color: #6d2941;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .card h2 {
+      font-size: 0.95rem;
+      margin-top: 4px;
+      color: #8c2948;
+    }
+    .card p {
+      font-size: 0.86rem;
+      color: #5f455f;
+    }
+
+    .message-block {
+      margin-top: 32px;
+      background: linear-gradient(135deg, #ffe5f0, #fff);
+      border-radius: 18px;
+      padding: 18px 16px 20px;
+      border: 1px solid #ffd2e4;
+      box-shadow: 0 10px 24px rgba(0,0,0,0.03);
+    }
+    .message-block h3 {
+      font-size: 1rem;
+      margin-bottom: 8px;
+      color: #b0184e;
+    }
+    .message-block p {
+      font-size: 0.95rem;
+      color: #4c374c;
+      margin-bottom: 6px;
+    }
+    .signature {
+      margin-top: 10px;
+      font-size: 0.92rem;
+      text-align: right;
+      color: #7c4a67;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.75rem;
+      color: #a07ca0;
+      margin-top: 26px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <header>
+      <div class="tag">Feliz cumpleaños</div>
+      <h1>Mi mundo eres tú, [[Maripau]] 💗</h1>
+      <p class="sub">
+        Hoy celebro tu vida, tu risa, tus abrazos y cada uno de los momentos
+        que hacen que a tu lado todo tenga más sentido.
+      </p>
+      <div class="heart-line">♡ ♡ ♡</div>
+    </header>
+
+    <h2 class="section-title">Nuestros momentos favoritos</h2>
+    <p class="note">Una mini galería de recuerdos.</p>
+
+    <section class="gallery">
+      <!-- FOTO 1 -->
+      <article class="card">
+        <img src="img/foto1-romantica.jpg" alt="Recuerdo juntos">
+        <span class="chip">Nosotros</span>
+        <h2>Cuando todo parecía detenerse</h2>
+        <p>
+          Ese día entendí que linda es tu risa y lo bien que te ves cuando eres feliz.
+        </p>
+      </article>
+
+      <!-- FOTO 2 -->
+      <article class="card">
+        <img src="img/foto2-risas.jpg" alt="Momento divertido">
+        <span class="chip">Risas</span>
+        <h2>Incluso los días simples son mágicos</h2>
+        <p>
+          No importa el lugar mientras estés tú.
+        </p>
+      </article>
+
+      <!-- FOTO 3 -->
+      <article class="card">
+        <img src="img/foto3-caminata.jpg" alt="Caminando juntos">
+        <span class="chip">Contigo</span>
+        <h2>Un paso a la vez, pero juntos</h2>
+        <p>
+          Me encanta caminar a tu lado, sin prisa.
+        </p>
+      </article>
+
+	<!-- FOTO 4 -->
+      <article class="card">
+        <img src="img/foto4-viajes.jpg" alt="viajando">
+        <span class="chip">Contigo</span>
+        <h2>Un lugar, Un destino contigo</h2>
+        <p>
+          Me encanta viajar contigo y re descubir.
+        </p>
+      </article>
+
+
+      <!-- Si quieres más fotos, duplica una tarjeta y cambia el texto e imagen -->
+    </section>
+
+    <section class="message-block">
+      <h3>Lo que quiero decirte hoy</h3>
+      <p>
+        Gracias por estar un año mas, que sigas cosechando risas, momentos lindos, y sobre todo siento inmensamente feliz.
+      </p>
+      <p>
+        Deseo que este nuevo año de vida te traiga todo lo que sueñas, y que
+        yo pueda seguir estando a tu lado para aplaudir cada uno de tus logros.
+      </p>
+      <p>
+        No sé qué traerá el futuro, pero espero que sea lo mejor y que sea juntos.
+      </p>
+      <div class="signature">
+        Con todo mi amor,<br>
+        [GP]]
+      </div>
+    </section>
+
+    <footer>
+      Hecho con mucho amor solo para ti ♡
+    </footer>
+  </div>
+</body>
+</html>
